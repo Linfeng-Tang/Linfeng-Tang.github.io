@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GenRF: Generative Registration-free Image Fusion</title>
-<meta name="author" content="Anonymous">
+<meta name="author" content="Linfeng Tang, Zhijun Fan, Yang Chen, Zizhuo Li, Hao Zhang, Jiayi Ma">
 <meta name="description" content="GenRF fuses misaligned and degraded infrared-visible, multi-exposure and multi-focus captures directly with a LoRA-adapted FLUX, without explicit registration or a separate restoration stage.">
 <meta name="keywords" content="Generative Image Fusion, Registration-free, Infrared and Visible Image Fusion, Multi-Exposure Fusion, Multi-Focus Fusion, Diffusion Model, FLUX, LoRA">
 <link rel="canonical" href="https://linfeng-tang.github.io/GenRF/">
@@ -161,6 +161,8 @@
     margin: 7px 0 0; font-size: 13px; color: var(--muted);
     display: flex; flex-wrap: wrap; gap: 3px 20px; justify-content: center;
   }
+  .affils a { color: var(--text-soft); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px; }
+  .affils a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .lede {
     margin: 24px auto 0; font-size: clamp(17px, 1.85vw, 21px); line-height: 1.55;
     color: var(--text-soft); max-width: 640px; text-wrap: balance;
@@ -521,12 +523,12 @@
   <div class="hero">
     <div class="wrap">
       <h1 class="title">GenRF: <span class="sub">Generative <span class="nb">Registration-free</span> <span class="nb">Image Fusion</span></span></h1>
-      <!-- camera-ready: replace the two lines below with the author list and affiliations -->
       <p class="authors">
-        Anonymous Authors
+        Linfeng Tang, Zhijun Fan, Yang Chen, Zizhuo Li, Hao Zhang, Jiayi Ma
       </p>
       <p class="affils">
-        <span>Paper under review</span>
+        <span><a href="https://arxiv.org/abs/2611.24157" target="_blank" rel="noopener">arXiv:2611.24157</a> [cs.CV]</span>
+        <span>Preprint, November 2026</span>
       </p>
       <p class="lede">
         <span class="ln">Misaligned, degraded, partially overlapping captures go in &mdash;</span>
@@ -1280,12 +1282,12 @@
             <span class="bib-name"><b>GenRF</b> &middot; this paper</span>
             <button class="btn btn-ghost btn-sm copy-btn" data-target="bibText">Copy</button>
           </div>
-          <pre class="bib" id="bibText">@article{genrf2026,
+          <pre class="bib" id="bibText">@article{tang2026genrf,
   title   = {GenRF: Generative Registration-free Image Fusion},
-  author  = {Anonymous},
-  journal = {Under review},
+  author  = {Linfeng Tang and Zhijun Fan and Yang Chen and Zizhuo Li and Hao Zhang and Jiayi Ma},
+  journal = {arXiv preprint arXiv:2611.24157},
   year    = {2026},
-  url     = {https://linfeng-tang.github.io/GenRF/}
+  url     = {https://arxiv.org/abs/2611.24157}
 }</pre>
         </div>
         <div class="bib-card">
@@ -1325,9 +1327,8 @@
 <script>
   // ---- outbound links ----
   const LINKS = {
-    // The arXiv entry is not up yet, so Paper points at the repository for now.
-    paper: "https://github.com/Linfeng-Tang/GenRF",   // TODO: swap for https://arxiv.org/abs/XXXX.XXXXX
-    code:  "https://github.com/Linfeng-Tang/GenRF"
+    paper: "https://arxiv.org/abs/2611.24157",
+    code:  "https://github.com/Linfeng-Tang/GenRF"   // private for now; opens to the public later
   };
   document.querySelectorAll("[data-link]").forEach(a => {
     const url = LINKS[a.dataset.link];
