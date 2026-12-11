@@ -6,7 +6,7 @@
       "year": "2026"
     },
     "PyRqpAsAAAAJ:1yQoGdGgb4wC": {
-      "citations": 106,
+      "citations": 105,
       "title": "C2RF: Bridging Multi-modal Image Registration and Fusion via Commonality Mining and Contrastive Learning",
       "year": "2025"
     },
@@ -21,7 +21,7 @@
       "year": "2023"
     },
     "PyRqpAsAAAAJ:5Ul4iDaHHb8C": {
-      "citations": 1413,
+      "citations": 1414,
       "title": "Image fusion in the loop of high-level vision tasks: A semantic-aware real-time infrared and visible image fusion network",
       "year": "2022"
     },
@@ -36,12 +36,12 @@
       "year": "2022"
     },
     "PyRqpAsAAAAJ:Fu2w8maKXqMC": {
-      "citations": 65,
+      "citations": 64,
       "title": "Controlfusion: A controllable image fusion network with language-vision degradation prompts",
       "year": "2026"
     },
     "PyRqpAsAAAAJ:J-pR_7NvFogC": {
-      "citations": 672,
+      "citations": 673,
       "title": "DIVFusion: Darkness-free infrared and visible image fusion",
       "year": "2022"
     },
@@ -56,7 +56,7 @@
       "year": "2024"
     },
     "PyRqpAsAAAAJ:Mojj43d5GZwC": {
-      "citations": 28,
+      "citations": 29,
       "title": "PTET: A progressive token exchanging transformer for infrared and visible image fusion",
       "year": "2024"
     },
@@ -76,7 +76,7 @@
       "year": "2024"
     },
     "PyRqpAsAAAAJ:VOx2b1Wkg3QC": {
-      "citations": 1566,
+      "citations": 1568,
       "title": "PIAFusion: A progressive infrared and visible image fusion network based on illumination aware",
       "year": "2022"
     },
@@ -91,17 +91,17 @@
       "year": "2023"
     },
     "PyRqpAsAAAAJ:XiVPGOgt02cC": {
-      "citations": 512,
+      "citations": 513,
       "title": "Rethinking the necessity of image fusion in high-level vision tasks: A practical infrared and visible image fusion network based on progressive semantic injection and scene …",
       "year": "2023"
     },
     "PyRqpAsAAAAJ:Y5dfb0dijaUC": {
-      "citations": 445,
+      "citations": 446,
       "title": "Text-if: Leveraging semantic text guidance for degradation-aware and interactive image fusion",
       "year": "2024"
     },
     "PyRqpAsAAAAJ:ZuybSZzF8UAC": {
-      "citations": 22,
+      "citations": 21,
       "title": "Comatch: Dynamic covisibility-aware transformer for bilateral subpixel-level semi-dense image matching",
       "year": "2025"
     },
@@ -121,7 +121,7 @@
       "year": "2025"
     },
     "PyRqpAsAAAAJ:eJXPG6dFmWUC": {
-      "citations": 1921,
+      "citations": 1923,
       "title": "SwinFusion: Cross-domain long-range learning for general image fusion via swin transformer",
       "year": "2022"
     },
@@ -136,7 +136,7 @@
       "year": "2026"
     },
     "PyRqpAsAAAAJ:geHnlv5EZngC": {
-      "citations": 747,
+      "citations": 746,
       "title": "STDFusionNet: An infrared and visible image fusion network based on salient target detection",
       "year": "2021"
     },
@@ -151,7 +151,7 @@
       "year": "2024"
     },
     "PyRqpAsAAAAJ:t6usbXjVLHcC": {
-      "citations": 524,
+      "citations": 522,
       "title": "Diff-retinex: Rethinking low-light image enhancement with a generative diffusion model",
       "year": "2023"
     },
@@ -161,7 +161,7 @@
       "year": "2026"
     },
     "PyRqpAsAAAAJ:tkaPQYYpVKoC": {
-      "citations": 308,
+      "citations": 309,
       "title": "Diff-IF: Multi-modality image fusion via diffusion model with fusion knowledge prior",
       "year": "2024"
     },
@@ -171,7 +171,7 @@
       "year": "Unknown year"
     },
     "PyRqpAsAAAAJ:uLbwQdceFCQC": {
-      "citations": 117,
+      "citations": 116,
       "title": "Mask-DiFuser: A masked diffusion model for unified unsupervised image fusion",
       "year": "2026"
     },
@@ -181,15 +181,15 @@
       "year": "2022"
     },
     "PyRqpAsAAAAJ:ye4kPcJQO24C": {
-      "citations": 13,
+      "citations": 12,
       "title": "DSPFusion: Image fusion via degradation and semantic dual-prior guidance",
       "year": "2026"
     }
   },
   "profile": {
-    "citations": 9992,
+    "citations": 9994,
     "hindex": 25,
     "i10index": 30,
-    "updated": "2026-12-07T08:22:30Z"
+    "updated": "2026-12-11T15:14:40Z"
   }
 }
