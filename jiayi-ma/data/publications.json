@@ -1,7 +1,13 @@
 {
   "source": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor/publications",
-  "syncedAt": "2026-12-16T12:21:31Z",
+  "syncedAt": "2026-12-17T07:16:47Z",
   "publications": [
+    {
+      "year": "2027",
+      "citation": "Hao Zhang, Xuhui Zuo, and Jiayi Ma*. \"Win-Win Fusion: Multi-Modal Image Fusion with Visual-Semantic Collaboration\", International Journal of Computer Vision, In Press.",
+      "links": [],
+      "paperChecked": true
+    },
     {
       "year": "2027",
       "citation": "Haiyang Jiang, Huabing Zhou, Huixin Jia, Hao Zhang, Linfeng Tang, Huiqin Zhang, Shihan Yao, Jun Li, and Jiayi Ma. \"A Comprehensive Survey of Image Fusion: Unified Perspectives Across Multi-Modal, Digital Photography, Remote Sensing, and General Image Scenarios\", Chinese Journal of Information Fusion, In Press.",
@@ -3671,5 +3677,6 @@
       "links": [],
       "paperChecked": true
     }
-  ]
+  ],
+  "citationSyncedAt": "2026-12-17T07:16:54Z"
 }
