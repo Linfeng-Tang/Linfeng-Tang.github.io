@@ -1,6 +1,6 @@
 {
   "source": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor/publications",
-  "syncedAt": "2026-12-17T07:16:47Z",
+  "syncedAt": "2026-12-18T06:33:09Z",
   "publications": [
     {
       "year": "2027",
@@ -63,6 +63,42 @@
     {
       "year": "2027",
       "citation": "Jie Hua, Zhongyuan Wang, Xin Tian, Jinsheng Xiao, Gang Wu, Tao Lu, and Jiayi Ma. \"Robust Information Feature Pyramid Network for Low-Visible Object Detection\", IEEE/CAA Journal of Automatica Sinica, In Press.",
+      "links": [],
+      "paperChecked": true
+    },
+    {
+      "year": "2027",
+      "citation": "Hebaixu Wang, Jing Zhang, Haonan Guo, Di Wang, Jiayi Ma*, and Bo Du. \"OmniRSI: Taming Latent Diffusion for Unified Multimodal Remote Sensing Image Generation\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
+      "links": [],
+      "paperChecked": true
+    },
+    {
+      "year": "2027",
+      "citation": "Jiajun Le, Zizhuo Li, Yifan Lu, Lei Cao, and Jiayi Ma*. \"Geometry at the Last Mile: Beyond Local Appearance-Only Correspondence Search in Feature Matching\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
+      "links": [],
+      "paperChecked": true
+    },
+    {
+      "year": "2027",
+      "citation": "Jiajun Le, Yifan Lu, Zizhuo Li, Lei Cao, Junjun Jiang, and Jiayi Ma*. \"UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
+      "links": [],
+      "paperChecked": true
+    },
+    {
+      "year": "2027",
+      "citation": "Zizhuo Li, Yifan Lu, Jiajun Le, Xingyu Jiang, Linfeng Tang, Hao Zhang, and Jiayi Ma*. \"Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
+      "links": [],
+      "paperChecked": true
+    },
+    {
+      "year": "2027",
+      "citation": "Lei Cao, Yu Liu, Wenhua Liao, Peng Zhang, Fei Wang, Hao Zhang, Jiajun Le, Daiguo Zhou, Jian Luan, and Jiayi Ma*. \"WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
+      "links": [],
+      "paperChecked": true
+    },
+    {
+      "year": "2027",
+      "citation": "Xizhou Bu, Qingda Hu, Lei Zhou, Lingfeng Zhang, Yingbo Tang, Zihao Liu, Xinyi Tao, Zhiqiang Ma, Qingqiu Huang, Chufeng Tang, Hongbo Wang, Jing Zhang, Jiayi Ma, Hangjun Ye, Wei Li, and Xiaoshuai Hao. \"What Matters for Latent Actions in Robot Learning\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
       "links": [],
       "paperChecked": true
     },
@@ -3677,6 +3713,5 @@
       "links": [],
       "paperChecked": true
     }
-  ],
-  "citationSyncedAt": "2026-12-17T07:16:54Z"
+  ]
 }
