@@ -1,6 +1,6 @@
 {
   "source": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor/publications",
-  "syncedAt": "2027-01-01T08:15:48Z",
+  "syncedAt": "2027-01-02T07:43:59Z",
   "publications": [
     {
       "year": "2027",
@@ -18,9 +18,9 @@
       "year": "2027",
       "citation": "Yining Xie, Jiajun Chen, Zequn Liu, Ziyu Zhang, Jiayi Ma, and Jing Zhao. \"KnowCyto-Net: Semantic Evidence Grounding for Weakly Supervised Cervical Cytology Whole-Slide Screening\", IEEE Journal of Biomedical and Health Informatics, In Press.",
       "links": [],
-      "paperChecked": true,
       "paper": "https://ieeexplore.ieee.org/document/11864435/",
-      "paperSource": "crossref"
+      "paperSource": "crossref",
+      "paperChecked": true
     },
     {
       "year": "2027",
